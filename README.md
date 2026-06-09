@@ -39,7 +39,7 @@ O projeto aplica lógica computacional, análise de dados e sustentabilidade par
 ```bash
 git clone https://github.com/IgorLDev/mission-control-ai
 cd mission-control-ai
-python mission_control.py
+python mission_control.py```
 
 ## 👥 Equipe
 **Nome da missão:** Bioreator para ambientes extremos  
